@@ -1,3 +1,5 @@
+
+
 # yolo-labeling-tool
 
 ## 1. Overview
@@ -36,7 +38,7 @@ You should put the files listed below together.
  
 ## 2. Get Ready
 
-First of all, install the dependecies.
+First of all, install the dependencies.
 ```bash
 pip install -r requirements.txt
 ```
